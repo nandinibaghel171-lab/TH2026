@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tech Treasure Hunt - Level 3</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+        color: white;
+    }
+
+    /* floating snacks */
+    .float-item {
+        position: absolute;
+        font-size: 28px;
+        animation: floatUp 8s linear infinite;
+        opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+        0% { transform: translateY(100vh); }
+        100% { transform: translateY(-10vh); }
+    }
+
+    /* vending machine glow box */
+    .box {
+        position: relative;
+        z-index: 10;
+        max-width: 650px;
+        padding: 30px;
+        border-radius: 15px;
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(14px);
+        border: 1px solid rgba(255,255,255,0.2);
+        box-shadow: 0 0 25px rgba(0,0,0,0.5);
+        text-align: center;
+    }
+
+    h1 {
+        color: #38bdf8;
+    }
+
+    h2 {
+        color: #fbbf24;
+    }
+
+    .riddle {
+        margin-top: 20px;
+        padding: 18px;
+        border-radius: 12px;
+        background: rgba(0,0,0,0.4);
+        font-size: 18px;
+        border-left: 4px solid #22c55e;
+    }
+
+    .motivation {
+        margin-top: 20px;
+        font-style: italic;
+        color: #a7f3d0;
+    }
+
+    /* vending button animation */
+    .button {
+        margin-top: 15px;
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 10px;
+        background: #22c55e;
+        color: black;
+        font-weight: bold;
+        animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+        100% { transform: scale(1); }
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- floating snacks -->
+<div class="float-item" style="left:10%;">🥤</div>
+<div class="float-item" style="left:30%; animation-delay:2s;">🍫</div>
+<div class="float-item" style="left:50%; animation-delay:1s;">🍪</div>
+<div class="float-item" style="left:70%; animation-delay:3s;">🧃</div>
+<div class="float-item" style="left:85%; animation-delay:4s;">🍟</div>
+
+<div class="box">
+
+    <h1>🚀 Tech Treasure Hunt</h1>
+
+    <h2>🔓 Level 3</h2>
+
+    <h3>👋 Welcome Explorer!</h3>
+
+    <div class="riddle">
+        🧠 Press a button, choose your treat,<br>
+        this machine makes it quick and neat.
+    </div>
+
+    <div class="button">👉 PRESS ME</div>
+
+    <div class="motivation">
+        💡 “Small machines, big convenience — technology in every bite.”
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tech Treasure Hunt - Level 1</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(-45deg, #87ceeb, #e0f7ff, #b3e5ff, #ffffff);
+        background-size: 400% 400%;
+        animation: gradientBG 10s ease infinite;
+    }
+
+    /* Animated gradient background */
+    @keyframes gradientBG {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    /* Floating clouds */
+    .cloud {
+        position: absolute;
+        background: white;
+        border-radius: 50px;
+        opacity: 0.7;
+        animation: moveClouds 20s linear infinite;
+    }
+
+    .cloud::before,
+    .cloud::after {
+        content: "";
+        position: absolute;
+        background: white;
+        border-radius: 50%;
+    }
+
+    .cloud1 {
+        width: 120px;
+        height: 60px;
+        top: 80px;
+        left: -150px;
+    }
+
+    .cloud1::before {
+        width: 70px;
+        height: 70px;
+        top: -20px;
+        left: 10px;
+    }
+
+    .cloud1::after {
+        width: 80px;
+        height: 80px;
+        top: -30px;
+        left: 50px;
+    }
+
+    .cloud2 {
+        width: 160px;
+        height: 70px;
+        top: 200px;
+        left: -200px;
+        animation-duration: 30s;
+    }
+
+    .cloud2::before {
+        width: 80px;
+        height: 80px;
+        top: -25px;
+        left: 20px;
+    }
+
+    .cloud2::after {
+        width: 90px;
+        height: 90px;
+        top: -35px;
+        left: 70px;
+    }
+
+    @keyframes moveClouds {
+        from { transform: translateX(-200px); }
+        to { transform: translateX(120vw); }
+    }
+
+    /* Flying plane */
+    .plane {
+        position: absolute;
+        top: 120px;
+        font-size: 40px;
+        animation: flyPlane 12s linear infinite;
+    }
+
+    @keyframes flyPlane {
+        0% { left: -100px; transform: rotate(5deg); }
+        100% { left: 110vw; transform: rotate(-5deg); }
+    }
+
+    /* Main box */
+    .box {
+        position: relative;
+        z-index: 10;
+        max-width: 650px;
+        padding: 25px;
+        border-radius: 15px;
+        background: rgba(255,255,255,0.85);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        text-align: center;
+        backdrop-filter: blur(8px);
+    }
+
+    h1 {
+        color: #1d4ed8;
+    }
+
+    h2 {
+        color: #f59e0b;
+    }
+
+    .riddle {
+        margin-top: 20px;
+        padding: 18px;
+        border-radius: 12px;
+        background: #e0f2fe;
+        border-left: 5px solid #1d4ed8;
+        font-size: 18px;
+    }
+
+    .motivation {
+        margin-top: 20px;
+        font-style: italic;
+        color: #0f766e;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- Background animations -->
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="plane">✈️</div>
+
+<!-- Content -->
+<div class="box">
+
+    <h1>🚀 Tech Treasure Hunt</h1>
+
+    <h2>🔓 Level 1</h2>
+
+    <h3>👋 Welcome Explorer!</h3>
+
+    <div class="riddle">
+        🧠 I don't fly now, but once could soar,<br>
+        find the giant that stands at your core.
+    </div>
+
+    <div class="motivation">
+        💡 “Great explorers don’t look around, they look beyond.”
+    </div>
+
+</div>
+
+</body>
+</html>

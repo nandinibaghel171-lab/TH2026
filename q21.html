@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tech Treasure Hunt - Level 5</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to top, #0f172a, #1e3a8a, #60a5fa);
+        color: white;
+    }
+
+    /* falling parachutes */
+    .fall {
+        position: absolute;
+        font-size: 28px;
+        animation: drop 8s linear infinite;
+        opacity: 0.8;
+    }
+
+    @keyframes drop {
+        0% { transform: translateY(-20vh) rotate(0deg); }
+        100% { transform: translateY(120vh) rotate(360deg); }
+    }
+
+    /* clouds */
+    .cloud {
+        position: absolute;
+        font-size: 40px;
+        opacity: 0.5;
+        animation: drift 15s linear infinite;
+    }
+
+    @keyframes drift {
+        from { transform: translateX(-20vw); }
+        to { transform: translateX(120vw); }
+    }
+
+    /* main box */
+    .box {
+        position: relative;
+        z-index: 10;
+        max-width: 650px;
+        padding: 30px;
+        border-radius: 18px;
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(14px);
+        border: 1px solid rgba(255,255,255,0.2);
+        text-align: center;
+        box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+        color: #38bdf8;
+    }
+
+    h2 {
+        color: #fbbf24;
+    }
+
+    .riddle {
+        margin-top: 20px;
+        padding: 18px;
+        border-radius: 12px;
+        background: rgba(0,0,0,0.4);
+        font-size: 18px;
+        border-left: 4px solid #38bdf8;
+    }
+
+    .motivation {
+        margin-top: 20px;
+        font-style: italic;
+        color: #a7f3d0;
+    }
+
+    .icon {
+        font-size: 40px;
+        animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- clouds -->
+<div class="cloud" style="top:50px;">☁️</div>
+<div class="cloud" style="top:120px; animation-delay:3s;">☁️</div>
+
+<!-- falling parachutes -->
+<div class="fall" style="left:10%;">🪂</div>
+<div class="fall" style="left:30%; animation-delay:2s;">🪂</div>
+<div class="fall" style="left:50%; animation-delay:1s;">🪂</div>
+<div class="fall" style="left:70%; animation-delay:3s;">🪂</div>
+<div class="fall" style="left:85%; animation-delay:4s;">🪂</div>
+
+<div class="box">
+
+    <div class="icon">🪂</div>
+
+    <h1>🚀 Tech Treasure Hunt</h1>
+
+    <h2>🔓 Level 5</h2>
+
+    <h3>👋 Welcome Explorer!</h3>
+
+    <div class="riddle">
+        🧠 Not football, not cricket ground,<br>
+        here the fall must not touch the ground.
+    </div>
+
+    <div class="motivation">
+        💡 “Control your fall, or you lose the game of balance.”
+    </div>
+
+</div>
+
+</body>
+</html>

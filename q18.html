@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tech Treasure Hunt - Level 2</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #1e3c72, #2a5298, #0f172a);
+        animation: bgShift 8s infinite alternate;
+        color: white;
+    }
+
+    @keyframes bgShift {
+        0% { filter: hue-rotate(0deg); }
+        100% { filter: hue-rotate(30deg); }
+    }
+
+    /* floating camera icons */
+    .icon {
+        position: absolute;
+        font-size: 30px;
+        opacity: 0.6;
+        animation: floatIcons 10s linear infinite;
+    }
+
+    @keyframes floatIcons {
+        0% { transform: translateY(100vh) scale(0.8); }
+        100% { transform: translateY(-10vh) scale(1.2); }
+    }
+
+    .box {
+        position: relative;
+        z-index: 10;
+        max-width: 650px;
+        padding: 30px;
+        border-radius: 15px;
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 0 25px rgba(0,0,0,0.4);
+        text-align: center;
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    h1 {
+        color: #38bdf8;
+    }
+
+    h2 {
+        color: #fbbf24;
+    }
+
+    .riddle {
+        margin-top: 20px;
+        padding: 18px;
+        border-radius: 12px;
+        background: rgba(0,0,0,0.3);
+        font-size: 18px;
+        border-left: 4px solid #38bdf8;
+    }
+
+    .motivation {
+        margin-top: 20px;
+        font-style: italic;
+        color: #a7f3d0;
+    }
+
+    /* camera glow effect */
+    .glow {
+        font-size: 45px;
+        animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); opacity: 0.7; }
+        50% { transform: scale(1.2); opacity: 1; }
+        100% { transform: scale(1); opacity: 0.7; }
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- floating icons -->
+<div class="icon" style="left:10%;">📸</div>
+<div class="icon" style="left:30%; animation-delay:2s;">🎓</div>
+<div class="icon" style="left:60%; animation-delay:4s;">📷</div>
+<div class="icon" style="left:80%; animation-delay:1s;">✨</div>
+
+<div class="box">
+
+    <div class="glow">📸</div>
+
+    <h1>🚀 Tech Treasure Hunt</h1>
+
+    <h2>🔓 Level 2</h2>
+
+    <h3>👋 Welcome Explorer!</h3>
+
+    <div class="riddle">
+        🧠 Its not a program, yet it has a name,<br>
+        students click photos here for fame.
+    </div>
+
+    <div class="motivation">
+        💡 “Some places don’t teach, but still give memories for life.”
+    </div>
+
+</div>
+
+</body>
+</html>

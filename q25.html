@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Treasure Hunt - Level 4</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background: linear-gradient(to top, #020617, #0f172a, #1e3a8a);
+        color: white;
+    }
+
+    /* stars */
+    .star {
+        position: absolute;
+        width: 3px;
+        height: 3px;
+        background: white;
+        border-radius: 50%;
+        animation: twinkle 2s infinite;
+    }
+
+    @keyframes twinkle {
+        0%,100% { opacity: 0.2; }
+        50% { opacity: 1; }
+    }
+
+    /* rocket animation */
+    .rocket {
+        font-size: 50px;
+        position: absolute;
+        bottom: -80px;
+        animation: launch 6s linear infinite;
+    }
+
+    @keyframes launch {
+        0% { transform: translateY(0); }
+        100% { transform: translateY(-120vh); }
+    }
+
+    /* main box */
+    .box {
+        width: 90%;
+        max-width: 420px;
+        padding: 20px;
+        border-radius: 15px;
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 0 25px rgba(0,0,0,0.6);
+        position: relative;
+        z-index: 10;
+    }
+
+    .icon {
+        font-size: 40px;
+        animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    h1 {
+        font-size: 20px;
+        color: #38bdf8;
+        margin-top: 5px;
+    }
+
+    h2 {
+        font-size: 16px;
+        color: #fbbf24;
+    }
+
+    h3 {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .riddle {
+        margin-top: 15px;
+        padding: 15px;
+        font-size: 14px;
+        border-radius: 10px;
+        background: rgba(0,0,0,0.4);
+        border-left: 4px solid #38bdf8;
+    }
+
+    .motivation {
+        margin-top: 15px;
+        font-size: 12px;
+        font-style: italic;
+        color: #a7f3d0;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- stars -->
+<div class="star" style="top:10%; left:20%;"></div>
+<div class="star" style="top:30%; left:60%;"></div>
+<div class="star" style="top:50%; left:80%;"></div>
+<div class="star" style="top:20%; left:40%;"></div>
+<div class="star" style="top:70%; left:10%;"></div>
+
+<!-- rocket -->
+<div class="rocket">🚀</div>
+
+<div class="box">
+
+    <div class="icon">🚀</div>
+
+    <h1>Tech Treasure Hunt</h1>
+
+    <h2>🔓 Level 4</h2>
+
+    <h3>👋 Welcome Explorer!</h3>
+
+    <div class="riddle">
+        🧠 Up it goes touching the sky,<br>
+        find me where rocket lies.
+    </div>
+
+    <div class="motivation">
+        💡 “Don’t stop until you reach beyond the sky.”
+    </div>
+
+</div>
+
+</body>
+</html>

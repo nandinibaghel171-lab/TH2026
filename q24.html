@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Treasure Hunt - Level 3</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        overflow: hidden;
+        padding: 15px;
+        background: linear-gradient(135deg, #0f172a, #1e293b, #111827);
+        color: white;
+    }
+
+    /* floating energy particles */
+    .float {
+        position: absolute;
+        font-size: 24px;
+        animation: up 8s linear infinite;
+        opacity: 0.6;
+    }
+
+    @keyframes up {
+        0% { transform: translateY(100vh); }
+        100% { transform: translateY(-10vh); }
+    }
+
+    /* main box */
+    .box {
+        width: 90%;
+        max-width: 420px;
+        padding: 20px;
+        border-radius: 15px;
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    }
+
+    .icon {
+        font-size: 40px;
+        animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    h1 {
+        font-size: 20px;
+        color: #38bdf8;
+        margin-top: 5px;
+    }
+
+    h2 {
+        font-size: 16px;
+        color: #fbbf24;
+        margin-top: 5px;
+    }
+
+    h3 {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .riddle {
+        margin-top: 15px;
+        padding: 15px;
+        font-size: 14px;
+        border-radius: 10px;
+        background: rgba(0,0,0,0.4);
+        border-left: 4px solid #22c55e;
+        line-height: 1.5;
+    }
+
+    .motivation {
+        margin-top: 15px;
+        font-size: 12px;
+        font-style: italic;
+        color: #a7f3d0;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- floating coffee + energy -->
+<div class="float" style="left:10%;">☕</div>
+<div class="float" style="left:25%; animation-delay:2s;">⚡</div>
+<div class="float" style="left:40%; animation-delay:1s;">💻</div>
+<div class="float" style="left:60%; animation-delay:3s;">☕</div>
+<div class="float" style="left:80%; animation-delay:4s;">🚀</div>
+
+<div class="box">
+
+    <div class="icon">☕</div>
+
+    <h1>Tech Treasure Hunt</h1>
+
+    <h2>🔓 Level 3</h2>
+
+    <h3>👋 Welcome Explorer!</h3>
+
+    <div class="riddle">
+        🧠 Input coffee output productivity
+    </div>
+
+    <div class="motivation">
+        💡 “Great code begins with great coffee and focused mind.”
+    </div>
+
+</div>
+
+</body>
+</html>

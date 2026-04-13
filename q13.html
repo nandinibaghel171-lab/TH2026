@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Treasure Hunt - Level 7</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(-45deg, #2c3e50, #34495e, #1f1c2c, #928dab);
+        background-size: 400% 400%;
+        animation: bgMove 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes bgMove {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    .card {
+        width: 90%;
+        max-width: 560px;
+        padding: 25px;
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(14px);
+        box-shadow: 0 10px 35px rgba(0,0,0,0.5);
+        text-align: center;
+        border: 1px solid rgba(255,255,255,0.2);
+        animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: scale(0.9);}
+        to {opacity: 1; transform: scale(1);}
+    }
+
+    .title {
+        font-size: 28px;
+        font-weight: bold;
+        color: #00ffe5;
+        text-shadow: 0 0 12px #00ffe5;
+    }
+
+    .level {
+        margin-top: 8px;
+        font-size: 18px;
+        color: #ffcc00;
+        font-weight: bold;
+    }
+
+    .divider {
+        height: 1px;
+        background: rgba(255,255,255,0.2);
+        margin: 15px 0;
+    }
+
+    .riddle-title {
+        font-size: 18px;
+        color: #ff4d6d;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .riddle {
+        font-size: 17px;
+        line-height: 1.6;
+        color: #f1f1f1;
+    }
+
+    .motivation {
+        margin-top: 18px;
+        font-size: 14px;
+        font-style: italic;
+        color: #b3ffab;
+    }
+
+    .footer {
+        margin-top: 20px;
+        font-size: 12px;
+        opacity: 0.7;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="title">🚀 TECH TREASURE HUNT</div>
+    <div class="level">🔓 LEVEL 2 UNLOCKED</div>
+
+    <div class="divider"></div>
+
+    <h3>👀 Welcome Explorer</h3>
+
+    <div style="margin-top:15px;">
+        <div class="riddle-title">🧠 RIDDLE</div>
+        <div class="riddle">
+            debug your mind ,refresh your flow where caffine makes ideas grow
+        </div>
+    </div>
+
+    <div class="motivation">
+        💡 “Great ideas are born where minds relax and caffeine flows.”
+    </div>
+
+    <div class="footer">
+        ✨ Think, sip, and solve the mystery.
+    </div>
+
+</div>
+
+</body>
+</html>
